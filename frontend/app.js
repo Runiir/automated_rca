@@ -145,26 +145,38 @@ function buildSteps(state) {
   ];
 }
 
-function renderJourneyLinks() {
+function buildJourneyLinks() {
   if (!steps.length) {
     journeyLinksEl.innerHTML = '<div class="empty">No incident data yet.</div>';
+    prevStepBtn.disabled = true;
+    nextStepBtn.disabled = true;
     return;
   }
+
   journeyLinksEl.innerHTML = steps
     .map((step, idx) => {
       const classes = ["journey-link"];
-      if (idx === activeStepIndex) classes.push("active");
-      if (idx < activeStepIndex) classes.push("done");
       return `<button type="button" data-step="${idx}" class="${classes.join(" ")}">${step.label}</button>`;
     })
     .join("");
 
   journeyLinksEl.querySelectorAll("[data-step]").forEach((el) => {
-    el.addEventListener("click", () => setActiveStep(Number(el.dataset.step)));
+    el.addEventListener("click", () => {
+      void setActiveStep(Number(el.dataset.step));
+    });
   });
 
-  prevStepBtn.disabled = activeStepIndex <= 0;
-  nextStepBtn.disabled = activeStepIndex >= steps.length - 1;
+  updateJourneyLinksState();
+}
+
+function updateJourneyLinksState() {
+  const links = journeyLinksEl.querySelectorAll("[data-step]");
+  links.forEach((el, idx) => {
+    el.classList.toggle("active", idx === activeStepIndex);
+    el.classList.toggle("done", idx < activeStepIndex);
+  });
+  prevStepBtn.disabled = !steps.length || activeStepIndex <= 0;
+  nextStepBtn.disabled = !steps.length || activeStepIndex >= steps.length - 1;
 }
 
 function renderDuplicates(rows) {
@@ -241,7 +253,9 @@ async function renderDashboardStage(step) {
   dashboardDescriptionEl.textContent = dashboard.description || "";
   dashboardFeedLinkEl.href = dashboard.feed_url;
   dashboardFeedLinkEl.textContent = `Open ${dashboard.dashboard} feed JSON`;
-  dashboardErrorsEl.innerHTML = '<div class="empty">Loading dashboard errors...</div>';
+  if (!dashboardErrorsEl.innerHTML.trim()) {
+    dashboardErrorsEl.innerHTML = '<div class="empty">Loading dashboard errors...</div>';
+  }
 
   try {
     const feed = await getDashboardFeed(dashboard.feed_url);
@@ -322,11 +336,15 @@ async function renderCurrentStep() {
   }
 }
 
-function setActiveStep(index) {
+async function setActiveStep(index) {
   const clamped = Math.max(0, Math.min(index, steps.length - 1));
+  const scrollY = window.scrollY;
   activeStepIndex = clamped;
-  renderJourneyLinks();
-  renderCurrentStep();
+  updateJourneyLinksState();
+  await renderCurrentStep();
+  window.requestAnimationFrame(() => {
+    window.scrollTo({ top: scrollY, left: 0, behavior: "auto" });
+  });
 }
 
 function renderState(state, resetStep = true) {
@@ -334,6 +352,9 @@ function renderState(state, resetStep = true) {
   if (resetStep) {
     steps = buildSteps(state);
     activeStepIndex = 0;
+    buildJourneyLinks();
+  } else {
+    updateJourneyLinksState();
   }
   const aggregate = state.aggregate || {};
   mAlerts.textContent = aggregate.total_alerts || 0;
@@ -341,7 +362,6 @@ function renderState(state, resetStep = true) {
   mSwitches.textContent = Math.round(aggregate.switches_avoided || 0);
   mTime.textContent = formatHours(aggregate.minutes_saved || 0);
 
-  renderJourneyLinks();
   renderCurrentStep();
 }
 
@@ -386,6 +406,10 @@ async function runPipeline(event) {
 }
 
 runForm.addEventListener("submit", runPipeline);
-prevStepBtn.addEventListener("click", () => setActiveStep(activeStepIndex - 1));
-nextStepBtn.addEventListener("click", () => setActiveStep(activeStepIndex + 1));
+prevStepBtn.addEventListener("click", () => {
+  void setActiveStep(activeStepIndex - 1);
+});
+nextStepBtn.addEventListener("click", () => {
+  void setActiveStep(activeStepIndex + 1);
+});
 loadState().catch((error) => setStatus(`Error loading state: ${error.message}`, true));
