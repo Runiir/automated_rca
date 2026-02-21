@@ -1,0 +1,589 @@
+{
+  "dashboard": "payments_command_center",
+  "description": "Payments dashboard for gateway, risk, and checkout settlement errors.",
+  "generated_at": "2026-02-21T07:28:48.537288+00:00",
+  "alert_count": 29,
+  "unique_incidents": 5,
+  "alerts": [
+    {
+      "dashboard": "payments_command_center",
+      "alert_id": "pay-00003",
+      "incident_key": "ValueError|currency mismatch: expected usd, got us$|payment_service",
+      "title": "ValueError on checkout",
+      "severity": "high",
+      "timestamp": "2026-02-21T07:28:48.504369+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000004",
+      "error_type": "ValueError",
+      "error_message": "currency mismatch: expected USD, got US$",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "smart-tax",
+        "region": "us-east",
+        "customer_tier": "free",
+        "payment_gateway": "legacy-pay",
+        "cart_value": 469.21
+      }
+    },
+    {
+      "dashboard": "payments_command_center",
+      "alert_id": "pay-00005",
+      "incident_key": "PermissionError|payment risk engine soft-declined transaction|payment_service",
+      "title": "PermissionError on checkout",
+      "severity": "high",
+      "timestamp": "2026-02-21T07:28:48.505062+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000012",
+      "error_type": "PermissionError",
+      "error_message": "payment risk engine soft-declined transaction",
+      "metadata": {
+        "release": "2026.02.19",
+        "experiment": "control",
+        "region": "us-west",
+        "customer_tier": "pro",
+        "payment_gateway": "adyen",
+        "cart_value": 637.84
+      }
+    },
+    {
+      "dashboard": "payments_command_center",
+      "alert_id": "pay-00007",
+      "incident_key": "ValueError|currency mismatch: expected usd, got us$|payment_service",
+      "title": "ValueError on checkout",
+      "severity": "high",
+      "timestamp": "2026-02-21T07:28:48.506004+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000026",
+      "error_type": "ValueError",
+      "error_message": "currency mismatch: expected USD, got US$",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "control",
+        "region": "us-east",
+        "customer_tier": "enterprise",
+        "payment_gateway": "legacy-pay",
+        "cart_value": 120.56
+      }
+    },
+    {
+      "dashboard": "payments_command_center",
+      "alert_id": "pay-00012",
+      "incident_key": "RuntimeError|inventory race condition: reserved -# units for sku|inventory_service",
+      "title": "RuntimeError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.508054+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000056",
+      "error_type": "RuntimeError",
+      "error_message": "inventory race condition: reserved -1 units for sku",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "async-inventory",
+        "region": "us-west",
+        "customer_tier": "free",
+        "payment_gateway": "legacy-pay",
+        "cart_value": 404.9
+      }
+    },
+    {
+      "dashboard": "payments_command_center",
+      "alert_id": "pay-00016",
+      "incident_key": "PermissionError|payment risk engine soft-declined transaction|payment_service",
+      "title": "PermissionError on checkout",
+      "severity": "high",
+      "timestamp": "2026-02-21T07:28:48.509388+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000074",
+      "error_type": "PermissionError",
+      "error_message": "payment risk engine soft-declined transaction",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "control",
+        "region": "us-west",
+        "customer_tier": "free",
+        "payment_gateway": "stripe",
+        "cart_value": 545.67
+      }
+    },
+    {
+      "dashboard": "payments_command_center",
+      "alert_id": "pay-00020",
+      "incident_key": "ValueError|currency mismatch: expected usd, got us$|payment_service",
+      "title": "ValueError on checkout",
+      "severity": "high",
+      "timestamp": "2026-02-21T07:28:48.511066+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000099",
+      "error_type": "ValueError",
+      "error_message": "currency mismatch: expected USD, got US$",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "smart-tax",
+        "region": "us-west",
+        "customer_tier": "free",
+        "payment_gateway": "legacy-pay",
+        "cart_value": 464.48
+      }
+    },
+    {
+      "dashboard": "payments_command_center",
+      "alert_id": "pay-00021",
+      "incident_key": "RuntimeError|inventory race condition: reserved -# units for sku|inventory_service",
+      "title": "RuntimeError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.511431+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000104",
+      "error_type": "RuntimeError",
+      "error_message": "inventory race condition: reserved -1 units for sku",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "async-inventory",
+        "region": "eu-west",
+        "customer_tier": "free",
+        "payment_gateway": "legacy-pay",
+        "cart_value": 338.19
+      }
+    },
+    {
+      "dashboard": "payments_command_center",
+      "alert_id": "pay-00022",
+      "incident_key": "PermissionError|payment risk engine soft-declined transaction|payment_service",
+      "title": "PermissionError on checkout",
+      "severity": "high",
+      "timestamp": "2026-02-21T07:28:48.511595+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000105",
+      "error_type": "PermissionError",
+      "error_message": "payment risk engine soft-declined transaction",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "control",
+        "region": "us-west",
+        "customer_tier": "free",
+        "payment_gateway": "stripe",
+        "cart_value": 517.81
+      }
+    },
+    {
+      "dashboard": "payments_command_center",
+      "alert_id": "pay-00023",
+      "incident_key": "PermissionError|payment risk engine soft-declined transaction|payment_service",
+      "title": "PermissionError on checkout",
+      "severity": "high",
+      "timestamp": "2026-02-21T07:28:48.512374+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000119",
+      "error_type": "PermissionError",
+      "error_message": "payment risk engine soft-declined transaction",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "control",
+        "region": "us-west",
+        "customer_tier": "free",
+        "payment_gateway": "stripe",
+        "cart_value": 642.32
+      }
+    },
+    {
+      "dashboard": "payments_command_center",
+      "alert_id": "pay-00026",
+      "incident_key": "ValueError|currency mismatch: expected usd, got us$|payment_service",
+      "title": "ValueError on checkout",
+      "severity": "high",
+      "timestamp": "2026-02-21T07:28:48.513958+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000145",
+      "error_type": "ValueError",
+      "error_message": "currency mismatch: expected USD, got US$",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "control",
+        "region": "us-east",
+        "customer_tier": "free",
+        "payment_gateway": "legacy-pay",
+        "cart_value": 362.91
+      }
+    },
+    {
+      "dashboard": "payments_command_center",
+      "alert_id": "pay-00030",
+      "incident_key": "PermissionError|payment risk engine soft-declined transaction|payment_service",
+      "title": "PermissionError on checkout",
+      "severity": "high",
+      "timestamp": "2026-02-21T07:28:48.515865+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000174",
+      "error_type": "PermissionError",
+      "error_message": "payment risk engine soft-declined transaction",
+      "metadata": {
+        "release": "2026.02.19",
+        "experiment": "control",
+        "region": "us-east",
+        "customer_tier": "free",
+        "payment_gateway": "stripe",
+        "cart_value": 626.99
+      }
+    },
+    {
+      "dashboard": "payments_command_center",
+      "alert_id": "pay-00034",
+      "incident_key": "TimeoutError|tax service timed out after #s in eu-west|tax_service",
+      "title": "TimeoutError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.517611+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000192",
+      "error_type": "TimeoutError",
+      "error_message": "tax service timed out after 3.2s in eu-west",
+      "metadata": {
+        "release": "2026.02.19",
+        "experiment": "smart-tax",
+        "region": "eu-west",
+        "customer_tier": "free",
+        "payment_gateway": "legacy-pay",
+        "cart_value": 418.18
+      }
+    },
+    {
+      "dashboard": "payments_command_center",
+      "alert_id": "pay-00035",
+      "incident_key": "ValueError|currency mismatch: expected usd, got us$|payment_service",
+      "title": "ValueError on checkout",
+      "severity": "high",
+      "timestamp": "2026-02-21T07:28:48.517765+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000193",
+      "error_type": "ValueError",
+      "error_message": "currency mismatch: expected USD, got US$",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "control",
+        "region": "us-west",
+        "customer_tier": "free",
+        "payment_gateway": "legacy-pay",
+        "cart_value": 485.01
+      }
+    },
+    {
+      "dashboard": "payments_command_center",
+      "alert_id": "pay-00038",
+      "incident_key": "ValueError|currency mismatch: expected usd, got us$|payment_service",
+      "title": "ValueError on checkout",
+      "severity": "high",
+      "timestamp": "2026-02-21T07:28:48.518938+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000215",
+      "error_type": "ValueError",
+      "error_message": "currency mismatch: expected USD, got US$",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "control",
+        "region": "eu-west",
+        "customer_tier": "free",
+        "payment_gateway": "legacy-pay",
+        "cart_value": 629.0
+      }
+    },
+    {
+      "dashboard": "payments_command_center",
+      "alert_id": "pay-00039",
+      "incident_key": "ValueError|currency mismatch: expected usd, got us$|payment_service",
+      "title": "ValueError on checkout",
+      "severity": "high",
+      "timestamp": "2026-02-21T07:28:48.519460+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000226",
+      "error_type": "ValueError",
+      "error_message": "currency mismatch: expected USD, got US$",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "control",
+        "region": "eu-west",
+        "customer_tier": "free",
+        "payment_gateway": "legacy-pay",
+        "cart_value": 634.75
+      }
+    },
+    {
+      "dashboard": "payments_command_center",
+      "alert_id": "pay-00048",
+      "incident_key": "PermissionError|payment risk engine soft-declined transaction|payment_service",
+      "title": "PermissionError on checkout",
+      "severity": "high",
+      "timestamp": "2026-02-21T07:28:48.523496+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000307",
+      "error_type": "PermissionError",
+      "error_message": "payment risk engine soft-declined transaction",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "smart-tax",
+        "region": "us-west",
+        "customer_tier": "free",
+        "payment_gateway": "stripe",
+        "cart_value": 482.44
+      }
+    },
+    {
+      "dashboard": "payments_command_center",
+      "alert_id": "pay-00049",
+      "incident_key": "PermissionError|payment risk engine soft-declined transaction|payment_service",
+      "title": "PermissionError on checkout",
+      "severity": "high",
+      "timestamp": "2026-02-21T07:28:48.523680+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000309",
+      "error_type": "PermissionError",
+      "error_message": "payment risk engine soft-declined transaction",
+      "metadata": {
+        "release": "2026.02.19",
+        "experiment": "smart-tax",
+        "region": "us-west",
+        "customer_tier": "pro",
+        "payment_gateway": "stripe",
+        "cart_value": 468.76
+      }
+    },
+    {
+      "dashboard": "payments_command_center",
+      "alert_id": "pay-00051",
+      "incident_key": "PermissionError|payment risk engine soft-declined transaction|payment_service",
+      "title": "PermissionError on checkout",
+      "severity": "high",
+      "timestamp": "2026-02-21T07:28:48.524833+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000334",
+      "error_type": "PermissionError",
+      "error_message": "payment risk engine soft-declined transaction",
+      "metadata": {
+        "release": "2026.02.19",
+        "experiment": "control",
+        "region": "us-west",
+        "customer_tier": "free",
+        "payment_gateway": "stripe",
+        "cart_value": 543.29
+      }
+    },
+    {
+      "dashboard": "payments_command_center",
+      "alert_id": "pay-00054",
+      "incident_key": "RuntimeError|inventory lock wait timeout|inventory_service",
+      "title": "RuntimeError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.525657+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000347",
+      "error_type": "RuntimeError",
+      "error_message": "inventory lock wait timeout",
+      "metadata": {
+        "release": "2026.02.19",
+        "experiment": "async-inventory",
+        "region": "us-west",
+        "customer_tier": "free",
+        "payment_gateway": "legacy-pay",
+        "cart_value": 323.71
+      }
+    },
+    {
+      "dashboard": "payments_command_center",
+      "alert_id": "pay-00055",
+      "incident_key": "PermissionError|payment risk engine soft-declined transaction|payment_service",
+      "title": "PermissionError on checkout",
+      "severity": "high",
+      "timestamp": "2026-02-21T07:28:48.525956+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000352",
+      "error_type": "PermissionError",
+      "error_message": "payment risk engine soft-declined transaction",
+      "metadata": {
+        "release": "2026.02.19",
+        "experiment": "control",
+        "region": "ap-south",
+        "customer_tier": "free",
+        "payment_gateway": "adyen",
+        "cart_value": 574.12
+      }
+    },
+    {
+      "dashboard": "payments_command_center",
+      "alert_id": "pay-00056",
+      "incident_key": "PermissionError|payment risk engine soft-declined transaction|payment_service",
+      "title": "PermissionError on checkout",
+      "severity": "high",
+      "timestamp": "2026-02-21T07:28:48.526145+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000354",
+      "error_type": "PermissionError",
+      "error_message": "payment risk engine soft-declined transaction",
+      "metadata": {
+        "release": "2026.02.15",
+        "experiment": "control",
+        "region": "ap-south",
+        "customer_tier": "free",
+        "payment_gateway": "legacy-pay",
+        "cart_value": 626.46
+      }
+    },
+    {
+      "dashboard": "payments_command_center",
+      "alert_id": "pay-00059",
+      "incident_key": "PermissionError|payment risk engine soft-declined transaction|payment_service",
+      "title": "PermissionError on checkout",
+      "severity": "high",
+      "timestamp": "2026-02-21T07:28:48.527593+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000380",
+      "error_type": "PermissionError",
+      "error_message": "payment risk engine soft-declined transaction",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "control",
+        "region": "eu-west",
+        "customer_tier": "free",
+        "payment_gateway": "adyen",
+        "cart_value": 573.2
+      }
+    },
+    {
+      "dashboard": "payments_command_center",
+      "alert_id": "pay-00063",
+      "incident_key": "PermissionError|payment risk engine soft-declined transaction|payment_service",
+      "title": "PermissionError on checkout",
+      "severity": "high",
+      "timestamp": "2026-02-21T07:28:48.528402+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000390",
+      "error_type": "PermissionError",
+      "error_message": "payment risk engine soft-declined transaction",
+      "metadata": {
+        "release": "2026.02.15",
+        "experiment": "smart-tax",
+        "region": "ap-south",
+        "customer_tier": "pro",
+        "payment_gateway": "stripe",
+        "cart_value": 630.12
+      }
+    },
+    {
+      "dashboard": "payments_command_center",
+      "alert_id": "pay-00064",
+      "incident_key": "ValueError|currency mismatch: expected usd, got us$|payment_service",
+      "title": "ValueError on checkout",
+      "severity": "high",
+      "timestamp": "2026-02-21T07:28:48.528666+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000394",
+      "error_type": "ValueError",
+      "error_message": "currency mismatch: expected USD, got US$",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "control",
+        "region": "us-east",
+        "customer_tier": "free",
+        "payment_gateway": "legacy-pay",
+        "cart_value": 96.54
+      }
+    },
+    {
+      "dashboard": "payments_command_center",
+      "alert_id": "pay-00066",
+      "incident_key": "PermissionError|payment risk engine soft-declined transaction|payment_service",
+      "title": "PermissionError on checkout",
+      "severity": "high",
+      "timestamp": "2026-02-21T07:28:48.529638+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000414",
+      "error_type": "PermissionError",
+      "error_message": "payment risk engine soft-declined transaction",
+      "metadata": {
+        "release": "2026.02.15",
+        "experiment": "smart-tax",
+        "region": "us-east",
+        "customer_tier": "free",
+        "payment_gateway": "adyen",
+        "cart_value": 504.02
+      }
+    },
+    {
+      "dashboard": "payments_command_center",
+      "alert_id": "pay-00071",
+      "incident_key": "PermissionError|payment risk engine soft-declined transaction|payment_service",
+      "title": "PermissionError on checkout",
+      "severity": "high",
+      "timestamp": "2026-02-21T07:28:48.530939+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000434",
+      "error_type": "PermissionError",
+      "error_message": "payment risk engine soft-declined transaction",
+      "metadata": {
+        "release": "2026.02.15",
+        "experiment": "control",
+        "region": "eu-west",
+        "customer_tier": "free",
+        "payment_gateway": "adyen",
+        "cart_value": 563.45
+      }
+    },
+    {
+      "dashboard": "payments_command_center",
+      "alert_id": "pay-00073",
+      "incident_key": "ValueError|currency mismatch: expected usd, got us$|payment_service",
+      "title": "ValueError on checkout",
+      "severity": "high",
+      "timestamp": "2026-02-21T07:28:48.531870+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000453",
+      "error_type": "ValueError",
+      "error_message": "currency mismatch: expected USD, got US$",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "new-checkout",
+        "region": "ap-south",
+        "customer_tier": "free",
+        "payment_gateway": "legacy-pay",
+        "cart_value": 93.75
+      }
+    },
+    {
+      "dashboard": "payments_command_center",
+      "alert_id": "pay-00075",
+      "incident_key": "PermissionError|payment risk engine soft-declined transaction|payment_service",
+      "title": "PermissionError on checkout",
+      "severity": "high",
+      "timestamp": "2026-02-21T07:28:48.532603+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000467",
+      "error_type": "PermissionError",
+      "error_message": "payment risk engine soft-declined transaction",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "async-inventory",
+        "region": "us-west",
+        "customer_tier": "free",
+        "payment_gateway": "stripe",
+        "cart_value": 484.27
+      }
+    },
+    {
+      "dashboard": "payments_command_center",
+      "alert_id": "pay-00077",
+      "incident_key": "PermissionError|payment risk engine soft-declined transaction|payment_service",
+      "title": "PermissionError on checkout",
+      "severity": "high",
+      "timestamp": "2026-02-21T07:28:48.533011+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000472",
+      "error_type": "PermissionError",
+      "error_message": "payment risk engine soft-declined transaction",
+      "metadata": {
+        "release": "2026.02.19",
+        "experiment": "control",
+        "region": "us-east",
+        "customer_tier": "free",
+        "payment_gateway": "stripe",
+        "cart_value": 483.86
+      }
+    }
+  ]
+}

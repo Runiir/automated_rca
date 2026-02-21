@@ -1,0 +1,1109 @@
+{
+  "dashboard": "app_observability",
+  "description": "Engineering dashboard for app and infrastructure errors.",
+  "generated_at": "2026-02-21T07:28:48.536557+00:00",
+  "alert_count": 55,
+  "unique_incidents": 5,
+  "alerts": [
+    {
+      "dashboard": "app_observability",
+      "alert_id": "app-00001",
+      "incident_key": "RuntimeError|inventory race condition: reserved -# units for sku|inventory_service",
+      "title": "RuntimeError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.503724+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000000",
+      "error_type": "RuntimeError",
+      "error_message": "inventory race condition: reserved -1 units for sku",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "async-inventory",
+        "region": "us-east",
+        "customer_tier": "free",
+        "payment_gateway": "adyen",
+        "cart_value": 291.98
+      }
+    },
+    {
+      "dashboard": "app_observability",
+      "alert_id": "app-00002",
+      "incident_key": "KeyError|'credit_band missing from customer profile'|process_order",
+      "title": "KeyError on checkout",
+      "severity": "medium",
+      "timestamp": "2026-02-21T07:28:48.504137+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000002",
+      "error_type": "KeyError",
+      "error_message": "'credit_band missing from customer profile'",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "new-checkout",
+        "region": "us-east",
+        "customer_tier": "enterprise",
+        "payment_gateway": "adyen",
+        "cart_value": 119.39
+      }
+    },
+    {
+      "dashboard": "app_observability",
+      "alert_id": "app-00004",
+      "incident_key": "RuntimeError|inventory lock wait timeout|inventory_service",
+      "title": "RuntimeError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.504767+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000009",
+      "error_type": "RuntimeError",
+      "error_message": "inventory lock wait timeout",
+      "metadata": {
+        "release": "2026.02.15",
+        "experiment": "smart-tax",
+        "region": "ap-south",
+        "customer_tier": "free",
+        "payment_gateway": "adyen",
+        "cart_value": 608.76
+      }
+    },
+    {
+      "dashboard": "app_observability",
+      "alert_id": "app-00006",
+      "incident_key": "TimeoutError|tax service timed out after #s in eu-west|tax_service",
+      "title": "TimeoutError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.505353+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000015",
+      "error_type": "TimeoutError",
+      "error_message": "tax service timed out after 3.2s in eu-west",
+      "metadata": {
+        "release": "2026.02.19",
+        "experiment": "smart-tax",
+        "region": "eu-west",
+        "customer_tier": "pro",
+        "payment_gateway": "stripe",
+        "cart_value": 552.67
+      }
+    },
+    {
+      "dashboard": "app_observability",
+      "alert_id": "app-00008",
+      "incident_key": "RuntimeError|inventory race condition: reserved -# units for sku|inventory_service",
+      "title": "RuntimeError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.506466+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000033",
+      "error_type": "RuntimeError",
+      "error_message": "inventory race condition: reserved -1 units for sku",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "async-inventory",
+        "region": "us-east",
+        "customer_tier": "free",
+        "payment_gateway": "stripe",
+        "cart_value": 339.76
+      }
+    },
+    {
+      "dashboard": "app_observability",
+      "alert_id": "app-00009",
+      "incident_key": "TimeoutError|tax service timed out after #s in eu-west|tax_service",
+      "title": "TimeoutError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.506776+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000037",
+      "error_type": "TimeoutError",
+      "error_message": "tax service timed out after 3.2s in eu-west",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "smart-tax",
+        "region": "eu-west",
+        "customer_tier": "pro",
+        "payment_gateway": "adyen",
+        "cart_value": 250.71
+      }
+    },
+    {
+      "dashboard": "app_observability",
+      "alert_id": "app-00010",
+      "incident_key": "RuntimeError|inventory lock wait timeout|inventory_service",
+      "title": "RuntimeError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.507147+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000042",
+      "error_type": "RuntimeError",
+      "error_message": "inventory lock wait timeout",
+      "metadata": {
+        "release": "2026.02.19",
+        "experiment": "smart-tax",
+        "region": "us-east",
+        "customer_tier": "free",
+        "payment_gateway": "stripe",
+        "cart_value": 439.14
+      }
+    },
+    {
+      "dashboard": "app_observability",
+      "alert_id": "app-00011",
+      "incident_key": "RuntimeError|inventory race condition: reserved -# units for sku|inventory_service",
+      "title": "RuntimeError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.507772+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000053",
+      "error_type": "RuntimeError",
+      "error_message": "inventory race condition: reserved -1 units for sku",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "async-inventory",
+        "region": "us-east",
+        "customer_tier": "pro",
+        "payment_gateway": "adyen",
+        "cart_value": 380.88
+      }
+    },
+    {
+      "dashboard": "app_observability",
+      "alert_id": "app-00012",
+      "incident_key": "RuntimeError|inventory race condition: reserved -# units for sku|inventory_service",
+      "title": "RuntimeError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.508054+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000056",
+      "error_type": "RuntimeError",
+      "error_message": "inventory race condition: reserved -1 units for sku",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "async-inventory",
+        "region": "us-west",
+        "customer_tier": "free",
+        "payment_gateway": "legacy-pay",
+        "cart_value": 404.9
+      }
+    },
+    {
+      "dashboard": "app_observability",
+      "alert_id": "app-00013",
+      "incident_key": "RuntimeError|inventory lock wait timeout|inventory_service",
+      "title": "RuntimeError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.508363+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000060",
+      "error_type": "RuntimeError",
+      "error_message": "inventory lock wait timeout",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "smart-tax",
+        "region": "us-east",
+        "customer_tier": "pro",
+        "payment_gateway": "adyen",
+        "cart_value": 524.01
+      }
+    },
+    {
+      "dashboard": "app_observability",
+      "alert_id": "app-00014",
+      "incident_key": "TimeoutError|tax service timed out after #s in eu-west|tax_service",
+      "title": "TimeoutError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.508529+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000061",
+      "error_type": "TimeoutError",
+      "error_message": "tax service timed out after 3.2s in eu-west",
+      "metadata": {
+        "release": "2026.02.19",
+        "experiment": "smart-tax",
+        "region": "eu-west",
+        "customer_tier": "pro",
+        "payment_gateway": "stripe",
+        "cart_value": 481.18
+      }
+    },
+    {
+      "dashboard": "app_observability",
+      "alert_id": "app-00015",
+      "incident_key": "RuntimeError|inventory race condition: reserved -# units for sku|inventory_service",
+      "title": "RuntimeError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.509074+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000070",
+      "error_type": "RuntimeError",
+      "error_message": "inventory race condition: reserved -1 units for sku",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "async-inventory",
+        "region": "us-east",
+        "customer_tier": "free",
+        "payment_gateway": "adyen",
+        "cart_value": 326.12
+      }
+    },
+    {
+      "dashboard": "app_observability",
+      "alert_id": "app-00017",
+      "incident_key": "ConnectionError|tax endpoint returned malformed chunked response|tax_service",
+      "title": "ConnectionError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.509562+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000075",
+      "error_type": "ConnectionError",
+      "error_message": "tax endpoint returned malformed chunked response",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "smart-tax",
+        "region": "ap-south",
+        "customer_tier": "free",
+        "payment_gateway": "stripe",
+        "cart_value": 437.0
+      }
+    },
+    {
+      "dashboard": "app_observability",
+      "alert_id": "app-00018",
+      "incident_key": "RuntimeError|inventory race condition: reserved -# units for sku|inventory_service",
+      "title": "RuntimeError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.510025+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000082",
+      "error_type": "RuntimeError",
+      "error_message": "inventory race condition: reserved -1 units for sku",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "async-inventory",
+        "region": "us-east",
+        "customer_tier": "free",
+        "payment_gateway": "stripe",
+        "cart_value": 40.02
+      }
+    },
+    {
+      "dashboard": "app_observability",
+      "alert_id": "app-00019",
+      "incident_key": "TimeoutError|tax service timed out after #s in eu-west|tax_service",
+      "title": "TimeoutError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.510892+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000098",
+      "error_type": "TimeoutError",
+      "error_message": "tax service timed out after 3.2s in eu-west",
+      "metadata": {
+        "release": "2026.02.19",
+        "experiment": "smart-tax",
+        "region": "eu-west",
+        "customer_tier": "free",
+        "payment_gateway": "stripe",
+        "cart_value": 452.67
+      }
+    },
+    {
+      "dashboard": "app_observability",
+      "alert_id": "app-00021",
+      "incident_key": "RuntimeError|inventory race condition: reserved -# units for sku|inventory_service",
+      "title": "RuntimeError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.511431+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000104",
+      "error_type": "RuntimeError",
+      "error_message": "inventory race condition: reserved -1 units for sku",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "async-inventory",
+        "region": "eu-west",
+        "customer_tier": "free",
+        "payment_gateway": "legacy-pay",
+        "cart_value": 338.19
+      }
+    },
+    {
+      "dashboard": "app_observability",
+      "alert_id": "app-00024",
+      "incident_key": "RuntimeError|inventory race condition: reserved -# units for sku|inventory_service",
+      "title": "RuntimeError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.512605+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000121",
+      "error_type": "RuntimeError",
+      "error_message": "inventory race condition: reserved -1 units for sku",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "async-inventory",
+        "region": "us-east",
+        "customer_tier": "enterprise",
+        "payment_gateway": "stripe",
+        "cart_value": 144.72
+      }
+    },
+    {
+      "dashboard": "app_observability",
+      "alert_id": "app-00025",
+      "incident_key": "RuntimeError|inventory race condition: reserved -# units for sku|inventory_service",
+      "title": "RuntimeError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.513777+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000144",
+      "error_type": "RuntimeError",
+      "error_message": "inventory race condition: reserved -1 units for sku",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "async-inventory",
+        "region": "us-west",
+        "customer_tier": "free",
+        "payment_gateway": "stripe",
+        "cart_value": 354.86
+      }
+    },
+    {
+      "dashboard": "app_observability",
+      "alert_id": "app-00027",
+      "incident_key": "TimeoutError|tax service timed out after #s in eu-west|tax_service",
+      "title": "TimeoutError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.514129+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000146",
+      "error_type": "TimeoutError",
+      "error_message": "tax service timed out after 3.2s in eu-west",
+      "metadata": {
+        "release": "2026.02.15",
+        "experiment": "smart-tax",
+        "region": "eu-west",
+        "customer_tier": "free",
+        "payment_gateway": "stripe",
+        "cart_value": 78.45
+      }
+    },
+    {
+      "dashboard": "app_observability",
+      "alert_id": "app-00028",
+      "incident_key": "RuntimeError|inventory lock wait timeout|inventory_service",
+      "title": "RuntimeError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.514574+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000153",
+      "error_type": "RuntimeError",
+      "error_message": "inventory lock wait timeout",
+      "metadata": {
+        "release": "2026.02.15",
+        "experiment": "new-checkout",
+        "region": "eu-west",
+        "customer_tier": "free",
+        "payment_gateway": "stripe",
+        "cart_value": 466.57
+      }
+    },
+    {
+      "dashboard": "app_observability",
+      "alert_id": "app-00029",
+      "incident_key": "RuntimeError|inventory race condition: reserved -# units for sku|inventory_service",
+      "title": "RuntimeError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.515441+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000169",
+      "error_type": "RuntimeError",
+      "error_message": "inventory race condition: reserved -1 units for sku",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "async-inventory",
+        "region": "us-west",
+        "customer_tier": "pro",
+        "payment_gateway": "adyen",
+        "cart_value": 34.01
+      }
+    },
+    {
+      "dashboard": "app_observability",
+      "alert_id": "app-00031",
+      "incident_key": "TimeoutError|tax service timed out after #s in eu-west|tax_service",
+      "title": "TimeoutError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.516229+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000177",
+      "error_type": "TimeoutError",
+      "error_message": "tax service timed out after 3.2s in eu-west",
+      "metadata": {
+        "release": "2026.02.19",
+        "experiment": "smart-tax",
+        "region": "eu-west",
+        "customer_tier": "free",
+        "payment_gateway": "stripe",
+        "cart_value": 445.48
+      }
+    },
+    {
+      "dashboard": "app_observability",
+      "alert_id": "app-00032",
+      "incident_key": "TimeoutError|tax service timed out after #s in eu-west|tax_service",
+      "title": "TimeoutError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.516806+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000184",
+      "error_type": "TimeoutError",
+      "error_message": "tax service timed out after 3.2s in eu-west",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "smart-tax",
+        "region": "eu-west",
+        "customer_tier": "free",
+        "payment_gateway": "stripe",
+        "cart_value": 221.22
+      }
+    },
+    {
+      "dashboard": "app_observability",
+      "alert_id": "app-00033",
+      "incident_key": "TimeoutError|tax service timed out after #s in eu-west|tax_service",
+      "title": "TimeoutError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.517032+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000185",
+      "error_type": "TimeoutError",
+      "error_message": "tax service timed out after 3.2s in eu-west",
+      "metadata": {
+        "release": "2026.02.19",
+        "experiment": "smart-tax",
+        "region": "eu-west",
+        "customer_tier": "free",
+        "payment_gateway": "adyen",
+        "cart_value": 96.02
+      }
+    },
+    {
+      "dashboard": "app_observability",
+      "alert_id": "app-00034",
+      "incident_key": "TimeoutError|tax service timed out after #s in eu-west|tax_service",
+      "title": "TimeoutError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.517611+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000192",
+      "error_type": "TimeoutError",
+      "error_message": "tax service timed out after 3.2s in eu-west",
+      "metadata": {
+        "release": "2026.02.19",
+        "experiment": "smart-tax",
+        "region": "eu-west",
+        "customer_tier": "free",
+        "payment_gateway": "legacy-pay",
+        "cart_value": 418.18
+      }
+    },
+    {
+      "dashboard": "app_observability",
+      "alert_id": "app-00036",
+      "incident_key": "RuntimeError|inventory race condition: reserved -# units for sku|inventory_service",
+      "title": "RuntimeError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.518148+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000200",
+      "error_type": "RuntimeError",
+      "error_message": "inventory race condition: reserved -1 units for sku",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "async-inventory",
+        "region": "eu-west",
+        "customer_tier": "free",
+        "payment_gateway": "stripe",
+        "cart_value": 251.56
+      }
+    },
+    {
+      "dashboard": "app_observability",
+      "alert_id": "app-00037",
+      "incident_key": "TimeoutError|tax service timed out after #s in eu-west|tax_service",
+      "title": "TimeoutError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.518521+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000207",
+      "error_type": "TimeoutError",
+      "error_message": "tax service timed out after 3.2s in eu-west",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "smart-tax",
+        "region": "eu-west",
+        "customer_tier": "pro",
+        "payment_gateway": "stripe",
+        "cart_value": 24.13
+      }
+    },
+    {
+      "dashboard": "app_observability",
+      "alert_id": "app-00040",
+      "incident_key": "RuntimeError|inventory lock wait timeout|inventory_service",
+      "title": "RuntimeError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.520281+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000245",
+      "error_type": "RuntimeError",
+      "error_message": "inventory lock wait timeout",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "async-inventory",
+        "region": "ap-south",
+        "customer_tier": "free",
+        "payment_gateway": "adyen",
+        "cart_value": 395.86
+      }
+    },
+    {
+      "dashboard": "app_observability",
+      "alert_id": "app-00041",
+      "incident_key": "TimeoutError|tax service timed out after #s in eu-west|tax_service",
+      "title": "TimeoutError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.520615+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000251",
+      "error_type": "TimeoutError",
+      "error_message": "tax service timed out after 3.2s in eu-west",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "smart-tax",
+        "region": "eu-west",
+        "customer_tier": "pro",
+        "payment_gateway": "adyen",
+        "cart_value": 244.2
+      }
+    },
+    {
+      "dashboard": "app_observability",
+      "alert_id": "app-00042",
+      "incident_key": "RuntimeError|inventory race condition: reserved -# units for sku|inventory_service",
+      "title": "RuntimeError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.521107+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000261",
+      "error_type": "RuntimeError",
+      "error_message": "inventory race condition: reserved -1 units for sku",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "async-inventory",
+        "region": "eu-west",
+        "customer_tier": "free",
+        "payment_gateway": "stripe",
+        "cart_value": 42.56
+      }
+    },
+    {
+      "dashboard": "app_observability",
+      "alert_id": "app-00043",
+      "incident_key": "ConnectionError|tax endpoint returned malformed chunked response|tax_service",
+      "title": "ConnectionError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.521397+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000266",
+      "error_type": "ConnectionError",
+      "error_message": "tax endpoint returned malformed chunked response",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "control",
+        "region": "eu-west",
+        "customer_tier": "free",
+        "payment_gateway": "adyen",
+        "cart_value": 332.12
+      }
+    },
+    {
+      "dashboard": "app_observability",
+      "alert_id": "app-00044",
+      "incident_key": "RuntimeError|inventory lock wait timeout|inventory_service",
+      "title": "RuntimeError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.521842+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000275",
+      "error_type": "RuntimeError",
+      "error_message": "inventory lock wait timeout",
+      "metadata": {
+        "release": "2026.02.19",
+        "experiment": "async-inventory",
+        "region": "us-east",
+        "customer_tier": "free",
+        "payment_gateway": "adyen",
+        "cart_value": 108.92
+      }
+    },
+    {
+      "dashboard": "app_observability",
+      "alert_id": "app-00045",
+      "incident_key": "RuntimeError|inventory race condition: reserved -# units for sku|inventory_service",
+      "title": "RuntimeError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.522391+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000286",
+      "error_type": "RuntimeError",
+      "error_message": "inventory race condition: reserved -1 units for sku",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "async-inventory",
+        "region": "ap-south",
+        "customer_tier": "free",
+        "payment_gateway": "stripe",
+        "cart_value": 93.5
+      }
+    },
+    {
+      "dashboard": "app_observability",
+      "alert_id": "app-00046",
+      "incident_key": "TimeoutError|tax service timed out after #s in eu-west|tax_service",
+      "title": "TimeoutError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.522759+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000293",
+      "error_type": "TimeoutError",
+      "error_message": "tax service timed out after 3.2s in eu-west",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "smart-tax",
+        "region": "eu-west",
+        "customer_tier": "free",
+        "payment_gateway": "adyen",
+        "cart_value": 127.13
+      }
+    },
+    {
+      "dashboard": "app_observability",
+      "alert_id": "app-00047",
+      "incident_key": "TimeoutError|tax service timed out after #s in eu-west|tax_service",
+      "title": "TimeoutError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.523361+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000306",
+      "error_type": "TimeoutError",
+      "error_message": "tax service timed out after 3.2s in eu-west",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "smart-tax",
+        "region": "eu-west",
+        "customer_tier": "pro",
+        "payment_gateway": "stripe",
+        "cart_value": 130.3
+      }
+    },
+    {
+      "dashboard": "app_observability",
+      "alert_id": "app-00050",
+      "incident_key": "TimeoutError|tax service timed out after #s in eu-west|tax_service",
+      "title": "TimeoutError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.524137+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000318",
+      "error_type": "TimeoutError",
+      "error_message": "tax service timed out after 3.2s in eu-west",
+      "metadata": {
+        "release": "2026.02.19",
+        "experiment": "smart-tax",
+        "region": "eu-west",
+        "customer_tier": "free",
+        "payment_gateway": "stripe",
+        "cart_value": 367.72
+      }
+    },
+    {
+      "dashboard": "app_observability",
+      "alert_id": "app-00052",
+      "incident_key": "RuntimeError|inventory race condition: reserved -# units for sku|inventory_service",
+      "title": "RuntimeError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.525224+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000341",
+      "error_type": "RuntimeError",
+      "error_message": "inventory race condition: reserved -1 units for sku",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "async-inventory",
+        "region": "us-east",
+        "customer_tier": "pro",
+        "payment_gateway": "stripe",
+        "cart_value": 602.37
+      }
+    },
+    {
+      "dashboard": "app_observability",
+      "alert_id": "app-00053",
+      "incident_key": "RuntimeError|inventory race condition: reserved -# units for sku|inventory_service",
+      "title": "RuntimeError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.525439+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000344",
+      "error_type": "RuntimeError",
+      "error_message": "inventory race condition: reserved -1 units for sku",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "async-inventory",
+        "region": "us-west",
+        "customer_tier": "pro",
+        "payment_gateway": "stripe",
+        "cart_value": 245.84
+      }
+    },
+    {
+      "dashboard": "app_observability",
+      "alert_id": "app-00054",
+      "incident_key": "RuntimeError|inventory lock wait timeout|inventory_service",
+      "title": "RuntimeError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.525657+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000347",
+      "error_type": "RuntimeError",
+      "error_message": "inventory lock wait timeout",
+      "metadata": {
+        "release": "2026.02.19",
+        "experiment": "async-inventory",
+        "region": "us-west",
+        "customer_tier": "free",
+        "payment_gateway": "legacy-pay",
+        "cart_value": 323.71
+      }
+    },
+    {
+      "dashboard": "app_observability",
+      "alert_id": "app-00057",
+      "incident_key": "TimeoutError|tax service timed out after #s in eu-west|tax_service",
+      "title": "TimeoutError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.526595+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000360",
+      "error_type": "TimeoutError",
+      "error_message": "tax service timed out after 3.2s in eu-west",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "smart-tax",
+        "region": "eu-west",
+        "customer_tier": "free",
+        "payment_gateway": "stripe",
+        "cart_value": 570.96
+      }
+    },
+    {
+      "dashboard": "app_observability",
+      "alert_id": "app-00058",
+      "incident_key": "TimeoutError|tax service timed out after #s in eu-west|tax_service",
+      "title": "TimeoutError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.526834+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000363",
+      "error_type": "TimeoutError",
+      "error_message": "tax service timed out after 3.2s in eu-west",
+      "metadata": {
+        "release": "2026.02.19",
+        "experiment": "smart-tax",
+        "region": "eu-west",
+        "customer_tier": "free",
+        "payment_gateway": "adyen",
+        "cart_value": 241.77
+      }
+    },
+    {
+      "dashboard": "app_observability",
+      "alert_id": "app-00060",
+      "incident_key": "RuntimeError|inventory race condition: reserved -# units for sku|inventory_service",
+      "title": "RuntimeError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.527820+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000383",
+      "error_type": "RuntimeError",
+      "error_message": "inventory race condition: reserved -1 units for sku",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "async-inventory",
+        "region": "us-east",
+        "customer_tier": "free",
+        "payment_gateway": "stripe",
+        "cart_value": 140.56
+      }
+    },
+    {
+      "dashboard": "app_observability",
+      "alert_id": "app-00061",
+      "incident_key": "TimeoutError|tax service timed out after #s in eu-west|tax_service",
+      "title": "TimeoutError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.527966+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000384",
+      "error_type": "TimeoutError",
+      "error_message": "tax service timed out after 3.2s in eu-west",
+      "metadata": {
+        "release": "2026.02.15",
+        "experiment": "smart-tax",
+        "region": "eu-west",
+        "customer_tier": "pro",
+        "payment_gateway": "stripe",
+        "cart_value": 418.97
+      }
+    },
+    {
+      "dashboard": "app_observability",
+      "alert_id": "app-00062",
+      "incident_key": "RuntimeError|inventory race condition: reserved -# units for sku|inventory_service",
+      "title": "RuntimeError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.528226+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000388",
+      "error_type": "RuntimeError",
+      "error_message": "inventory race condition: reserved -1 units for sku",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "async-inventory",
+        "region": "us-east",
+        "customer_tier": "free",
+        "payment_gateway": "adyen",
+        "cart_value": 88.54
+      }
+    },
+    {
+      "dashboard": "app_observability",
+      "alert_id": "app-00065",
+      "incident_key": "RuntimeError|inventory race condition: reserved -# units for sku|inventory_service",
+      "title": "RuntimeError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.529378+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000410",
+      "error_type": "RuntimeError",
+      "error_message": "inventory race condition: reserved -1 units for sku",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "async-inventory",
+        "region": "us-east",
+        "customer_tier": "free",
+        "payment_gateway": "stripe",
+        "cart_value": 119.69
+      }
+    },
+    {
+      "dashboard": "app_observability",
+      "alert_id": "app-00067",
+      "incident_key": "RuntimeError|inventory race condition: reserved -# units for sku|inventory_service",
+      "title": "RuntimeError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.529911+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000418",
+      "error_type": "RuntimeError",
+      "error_message": "inventory race condition: reserved -1 units for sku",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "async-inventory",
+        "region": "ap-south",
+        "customer_tier": "free",
+        "payment_gateway": "stripe",
+        "cart_value": 388.7
+      }
+    },
+    {
+      "dashboard": "app_observability",
+      "alert_id": "app-00068",
+      "incident_key": "TimeoutError|tax service timed out after #s in eu-west|tax_service",
+      "title": "TimeoutError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.530284+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000425",
+      "error_type": "TimeoutError",
+      "error_message": "tax service timed out after 3.2s in eu-west",
+      "metadata": {
+        "release": "2026.02.15",
+        "experiment": "smart-tax",
+        "region": "eu-west",
+        "customer_tier": "free",
+        "payment_gateway": "stripe",
+        "cart_value": 388.87
+      }
+    },
+    {
+      "dashboard": "app_observability",
+      "alert_id": "app-00069",
+      "incident_key": "TimeoutError|tax service timed out after #s in eu-west|tax_service",
+      "title": "TimeoutError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.530543+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000429",
+      "error_type": "TimeoutError",
+      "error_message": "tax service timed out after 3.2s in eu-west",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "smart-tax",
+        "region": "eu-west",
+        "customer_tier": "free",
+        "payment_gateway": "stripe",
+        "cart_value": 501.34
+      }
+    },
+    {
+      "dashboard": "app_observability",
+      "alert_id": "app-00070",
+      "incident_key": "TimeoutError|tax service timed out after #s in eu-west|tax_service",
+      "title": "TimeoutError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.530794+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000433",
+      "error_type": "TimeoutError",
+      "error_message": "tax service timed out after 3.2s in eu-west",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "smart-tax",
+        "region": "eu-west",
+        "customer_tier": "free",
+        "payment_gateway": "stripe",
+        "cart_value": 182.6
+      }
+    },
+    {
+      "dashboard": "app_observability",
+      "alert_id": "app-00072",
+      "incident_key": "RuntimeError|inventory race condition: reserved -# units for sku|inventory_service",
+      "title": "RuntimeError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.531200+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000438",
+      "error_type": "RuntimeError",
+      "error_message": "inventory race condition: reserved -1 units for sku",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "async-inventory",
+        "region": "ap-south",
+        "customer_tier": "enterprise",
+        "payment_gateway": "stripe",
+        "cart_value": 344.43
+      }
+    },
+    {
+      "dashboard": "app_observability",
+      "alert_id": "app-00074",
+      "incident_key": "RuntimeError|inventory race condition: reserved -# units for sku|inventory_service",
+      "title": "RuntimeError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.532468+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000466",
+      "error_type": "RuntimeError",
+      "error_message": "inventory race condition: reserved -1 units for sku",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "async-inventory",
+        "region": "us-west",
+        "customer_tier": "free",
+        "payment_gateway": "stripe",
+        "cart_value": 201.12
+      }
+    },
+    {
+      "dashboard": "app_observability",
+      "alert_id": "app-00076",
+      "incident_key": "RuntimeError|inventory lock wait timeout|inventory_service",
+      "title": "RuntimeError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.532787+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000469",
+      "error_type": "RuntimeError",
+      "error_message": "inventory lock wait timeout",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "smart-tax",
+        "region": "ap-south",
+        "customer_tier": "free",
+        "payment_gateway": "adyen",
+        "cart_value": 311.27
+      }
+    },
+    {
+      "dashboard": "app_observability",
+      "alert_id": "app-00078",
+      "incident_key": "RuntimeError|inventory race condition: reserved -# units for sku|inventory_service",
+      "title": "RuntimeError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.533350+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000478",
+      "error_type": "RuntimeError",
+      "error_message": "inventory race condition: reserved -1 units for sku",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "async-inventory",
+        "region": "us-west",
+        "customer_tier": "free",
+        "payment_gateway": "adyen",
+        "cart_value": 637.32
+      }
+    },
+    {
+      "dashboard": "app_observability",
+      "alert_id": "app-00079",
+      "incident_key": "RuntimeError|inventory lock wait timeout|inventory_service",
+      "title": "RuntimeError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.533716+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000485",
+      "error_type": "RuntimeError",
+      "error_message": "inventory lock wait timeout",
+      "metadata": {
+        "release": "2026.02.19",
+        "experiment": "control",
+        "region": "us-west",
+        "customer_tier": "free",
+        "payment_gateway": "stripe",
+        "cart_value": 622.99
+      }
+    },
+    {
+      "dashboard": "app_observability",
+      "alert_id": "app-00080",
+      "incident_key": "TimeoutError|tax service timed out after #s in eu-west|tax_service",
+      "title": "TimeoutError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.534205+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000495",
+      "error_type": "TimeoutError",
+      "error_message": "tax service timed out after 3.2s in eu-west",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "smart-tax",
+        "region": "eu-west",
+        "customer_tier": "free",
+        "payment_gateway": "stripe",
+        "cart_value": 316.29
+      }
+    }
+  ]
+}

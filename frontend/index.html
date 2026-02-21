@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Incident Fusion Console</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=IBM+Plex+Mono:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="bg-orb orb-a"></div>
+    <div class="bg-orb orb-b"></div>
+    <main class="page">
+      <header class="hero reveal">
+        <p class="eyebrow">Incident Fusion Console</p>
+        <h1>Many Dashboards In. One Actionable Queue Out.</h1>
+        <p class="sub">
+          Simulate incidents, fan out noisy dashboard alerts, then collapse everything into one
+          centralized report that protects responder focus.
+        </p>
+      </header>
+
+      <section class="control card reveal">
+        <div class="control-title">Generate Dataset</div>
+        <form id="run-form">
+          <label>
+            Requests
+            <input id="requests" type="number" min="50" max="4000" value="500" />
+          </label>
+          <label>
+            Seed
+            <input id="seed" type="number" value="42" />
+          </label>
+          <label>
+            Top Incidents
+            <input id="top" type="number" min="3" max="20" value="8" />
+          </label>
+          <button id="run-btn" type="submit">Run Pipeline</button>
+        </form>
+        <div id="run-status" class="status">Idle</div>
+      </section>
+
+      <section class="metrics reveal">
+        <article class="metric card">
+          <h3>Raw Alerts</h3>
+          <p id="m-alerts">0</p>
+        </article>
+        <article class="metric card">
+          <h3>Unique Incidents</h3>
+          <p id="m-incidents">0</p>
+        </article>
+        <article class="metric card">
+          <h3>Switches Avoided</h3>
+          <p id="m-switches">0</p>
+        </article>
+        <article class="metric card">
+          <h3>Focus Time Recovered</h3>
+          <p id="m-time">0h</p>
+        </article>
+      </section>
+
+      <section class="card journey reveal">
+        <h2>Investigation Chain</h2>
+        <p class="journey-sub">
+          Start from the noisiest dashboard, move through the rest, then end on the unified
+          dashboard. Active dashboards vary by seed (often 2-4).
+        </p>
+        <div id="journey-links" class="journey-links"></div>
+        <div class="journey-actions">
+          <button id="prev-step" type="button">Previous</button>
+          <button id="next-step" type="button">Next</button>
+        </div>
+      </section>
+
+      <section id="dashboard-stage" class="card table-wrap reveal">
+        <h2 id="dashboard-title">Dashboard</h2>
+        <p id="dashboard-description" class="journey-sub"></p>
+        <p>
+          <a id="dashboard-feed-link" target="_blank" rel="noopener noreferrer">Open dashboard feed JSON</a>
+        </p>
+        <div id="dashboard-errors"></div>
+      </section>
+
+      <section id="unified-stage" class="reveal">
+        <div class="grid-two">
+          <article class="card table-wrap">
+            <h2>Active Sources In This Incident Set</h2>
+            <div id="active-sources"></div>
+          </article>
+          <article class="card table-wrap">
+            <h2>Cross-Dashboard Duplicates</h2>
+            <div id="duplicates"></div>
+          </article>
+        </div>
+
+        <article class="card table-wrap" style="margin-top: 10px">
+          <h2>Unified Incident Queue</h2>
+          <div id="queue"></div>
+        </article>
+
+        <article class="card table-wrap" style="margin-top: 10px">
+          <h2>Centralized Report</h2>
+          <div id="report-md" class="markdown"></div>
+        </article>
+      </section>
+    </main>
+    <script src="/app.js" defer></script>
+  </body>
+  </html>

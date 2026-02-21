@@ -1,0 +1,30 @@
+{
+  "generated_at": "2026-02-21T07:28:48.539165+00:00",
+  "inputs": {
+    "requests": 500,
+    "seed": 100,
+    "top": 8
+  },
+  "feeds": {
+    "app_observability": {
+      "alerts": 55,
+      "signal_snapshot": "RuntimeError=31, TimeoutError=21, ConnectionError=2"
+    },
+    "payments_command_center": {
+      "alerts": 29,
+      "signal_snapshot": "PermissionError=16, ValueError=9, RuntimeError=3"
+    },
+    "customer_experience_watch": {
+      "alerts": 44,
+      "signal_snapshot": "TimeoutError=21, RuntimeError=11, PermissionError=5"
+    }
+  },
+  "central": {
+    "total_alerts": 128.0,
+    "unique_incidents": 7.0,
+    "switches_avoided": 120.0,
+    "minutes_saved": 660.0,
+    "deep_work_blocks": 26.4
+  },
+  "report": "reports/centralized_incident_report.md"
+}

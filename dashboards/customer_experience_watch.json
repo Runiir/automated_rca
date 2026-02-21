@@ -1,0 +1,889 @@
+{
+  "dashboard": "customer_experience_watch",
+  "description": "Customer experience dashboard for user-facing and regional anomalies.",
+  "generated_at": "2026-02-21T07:28:48.537817+00:00",
+  "alert_count": 44,
+  "unique_incidents": 7,
+  "alerts": [
+    {
+      "dashboard": "customer_experience_watch",
+      "alert_id": "cx-00002",
+      "incident_key": "KeyError|'credit_band missing from customer profile'|process_order",
+      "title": "KeyError on checkout",
+      "severity": "medium",
+      "timestamp": "2026-02-21T07:28:48.504137+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000002",
+      "error_type": "KeyError",
+      "error_message": "'credit_band missing from customer profile'",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "new-checkout",
+        "region": "us-east",
+        "customer_tier": "enterprise",
+        "payment_gateway": "adyen",
+        "cart_value": 119.39
+      }
+    },
+    {
+      "dashboard": "customer_experience_watch",
+      "alert_id": "cx-00004",
+      "incident_key": "RuntimeError|inventory lock wait timeout|inventory_service",
+      "title": "RuntimeError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.504767+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000009",
+      "error_type": "RuntimeError",
+      "error_message": "inventory lock wait timeout",
+      "metadata": {
+        "release": "2026.02.15",
+        "experiment": "smart-tax",
+        "region": "ap-south",
+        "customer_tier": "free",
+        "payment_gateway": "adyen",
+        "cart_value": 608.76
+      }
+    },
+    {
+      "dashboard": "customer_experience_watch",
+      "alert_id": "cx-00006",
+      "incident_key": "TimeoutError|tax service timed out after #s in eu-west|tax_service",
+      "title": "TimeoutError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.505353+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000015",
+      "error_type": "TimeoutError",
+      "error_message": "tax service timed out after 3.2s in eu-west",
+      "metadata": {
+        "release": "2026.02.19",
+        "experiment": "smart-tax",
+        "region": "eu-west",
+        "customer_tier": "pro",
+        "payment_gateway": "stripe",
+        "cart_value": 552.67
+      }
+    },
+    {
+      "dashboard": "customer_experience_watch",
+      "alert_id": "cx-00007",
+      "incident_key": "ValueError|currency mismatch: expected usd, got us$|payment_service",
+      "title": "ValueError on checkout",
+      "severity": "high",
+      "timestamp": "2026-02-21T07:28:48.506004+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000026",
+      "error_type": "ValueError",
+      "error_message": "currency mismatch: expected USD, got US$",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "control",
+        "region": "us-east",
+        "customer_tier": "enterprise",
+        "payment_gateway": "legacy-pay",
+        "cart_value": 120.56
+      }
+    },
+    {
+      "dashboard": "customer_experience_watch",
+      "alert_id": "cx-00009",
+      "incident_key": "TimeoutError|tax service timed out after #s in eu-west|tax_service",
+      "title": "TimeoutError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.506776+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000037",
+      "error_type": "TimeoutError",
+      "error_message": "tax service timed out after 3.2s in eu-west",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "smart-tax",
+        "region": "eu-west",
+        "customer_tier": "pro",
+        "payment_gateway": "adyen",
+        "cart_value": 250.71
+      }
+    },
+    {
+      "dashboard": "customer_experience_watch",
+      "alert_id": "cx-00014",
+      "incident_key": "TimeoutError|tax service timed out after #s in eu-west|tax_service",
+      "title": "TimeoutError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.508529+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000061",
+      "error_type": "TimeoutError",
+      "error_message": "tax service timed out after 3.2s in eu-west",
+      "metadata": {
+        "release": "2026.02.19",
+        "experiment": "smart-tax",
+        "region": "eu-west",
+        "customer_tier": "pro",
+        "payment_gateway": "stripe",
+        "cart_value": 481.18
+      }
+    },
+    {
+      "dashboard": "customer_experience_watch",
+      "alert_id": "cx-00017",
+      "incident_key": "ConnectionError|tax endpoint returned malformed chunked response|tax_service",
+      "title": "ConnectionError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.509562+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000075",
+      "error_type": "ConnectionError",
+      "error_message": "tax endpoint returned malformed chunked response",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "smart-tax",
+        "region": "ap-south",
+        "customer_tier": "free",
+        "payment_gateway": "stripe",
+        "cart_value": 437.0
+      }
+    },
+    {
+      "dashboard": "customer_experience_watch",
+      "alert_id": "cx-00019",
+      "incident_key": "TimeoutError|tax service timed out after #s in eu-west|tax_service",
+      "title": "TimeoutError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.510892+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000098",
+      "error_type": "TimeoutError",
+      "error_message": "tax service timed out after 3.2s in eu-west",
+      "metadata": {
+        "release": "2026.02.19",
+        "experiment": "smart-tax",
+        "region": "eu-west",
+        "customer_tier": "free",
+        "payment_gateway": "stripe",
+        "cart_value": 452.67
+      }
+    },
+    {
+      "dashboard": "customer_experience_watch",
+      "alert_id": "cx-00021",
+      "incident_key": "RuntimeError|inventory race condition: reserved -# units for sku|inventory_service",
+      "title": "RuntimeError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.511431+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000104",
+      "error_type": "RuntimeError",
+      "error_message": "inventory race condition: reserved -1 units for sku",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "async-inventory",
+        "region": "eu-west",
+        "customer_tier": "free",
+        "payment_gateway": "legacy-pay",
+        "cart_value": 338.19
+      }
+    },
+    {
+      "dashboard": "customer_experience_watch",
+      "alert_id": "cx-00024",
+      "incident_key": "RuntimeError|inventory race condition: reserved -# units for sku|inventory_service",
+      "title": "RuntimeError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.512605+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000121",
+      "error_type": "RuntimeError",
+      "error_message": "inventory race condition: reserved -1 units for sku",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "async-inventory",
+        "region": "us-east",
+        "customer_tier": "enterprise",
+        "payment_gateway": "stripe",
+        "cart_value": 144.72
+      }
+    },
+    {
+      "dashboard": "customer_experience_watch",
+      "alert_id": "cx-00027",
+      "incident_key": "TimeoutError|tax service timed out after #s in eu-west|tax_service",
+      "title": "TimeoutError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.514129+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000146",
+      "error_type": "TimeoutError",
+      "error_message": "tax service timed out after 3.2s in eu-west",
+      "metadata": {
+        "release": "2026.02.15",
+        "experiment": "smart-tax",
+        "region": "eu-west",
+        "customer_tier": "free",
+        "payment_gateway": "stripe",
+        "cart_value": 78.45
+      }
+    },
+    {
+      "dashboard": "customer_experience_watch",
+      "alert_id": "cx-00028",
+      "incident_key": "RuntimeError|inventory lock wait timeout|inventory_service",
+      "title": "RuntimeError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.514574+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000153",
+      "error_type": "RuntimeError",
+      "error_message": "inventory lock wait timeout",
+      "metadata": {
+        "release": "2026.02.15",
+        "experiment": "new-checkout",
+        "region": "eu-west",
+        "customer_tier": "free",
+        "payment_gateway": "stripe",
+        "cart_value": 466.57
+      }
+    },
+    {
+      "dashboard": "customer_experience_watch",
+      "alert_id": "cx-00031",
+      "incident_key": "TimeoutError|tax service timed out after #s in eu-west|tax_service",
+      "title": "TimeoutError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.516229+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000177",
+      "error_type": "TimeoutError",
+      "error_message": "tax service timed out after 3.2s in eu-west",
+      "metadata": {
+        "release": "2026.02.19",
+        "experiment": "smart-tax",
+        "region": "eu-west",
+        "customer_tier": "free",
+        "payment_gateway": "stripe",
+        "cart_value": 445.48
+      }
+    },
+    {
+      "dashboard": "customer_experience_watch",
+      "alert_id": "cx-00032",
+      "incident_key": "TimeoutError|tax service timed out after #s in eu-west|tax_service",
+      "title": "TimeoutError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.516806+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000184",
+      "error_type": "TimeoutError",
+      "error_message": "tax service timed out after 3.2s in eu-west",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "smart-tax",
+        "region": "eu-west",
+        "customer_tier": "free",
+        "payment_gateway": "stripe",
+        "cart_value": 221.22
+      }
+    },
+    {
+      "dashboard": "customer_experience_watch",
+      "alert_id": "cx-00033",
+      "incident_key": "TimeoutError|tax service timed out after #s in eu-west|tax_service",
+      "title": "TimeoutError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.517032+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000185",
+      "error_type": "TimeoutError",
+      "error_message": "tax service timed out after 3.2s in eu-west",
+      "metadata": {
+        "release": "2026.02.19",
+        "experiment": "smart-tax",
+        "region": "eu-west",
+        "customer_tier": "free",
+        "payment_gateway": "adyen",
+        "cart_value": 96.02
+      }
+    },
+    {
+      "dashboard": "customer_experience_watch",
+      "alert_id": "cx-00034",
+      "incident_key": "TimeoutError|tax service timed out after #s in eu-west|tax_service",
+      "title": "TimeoutError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.517611+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000192",
+      "error_type": "TimeoutError",
+      "error_message": "tax service timed out after 3.2s in eu-west",
+      "metadata": {
+        "release": "2026.02.19",
+        "experiment": "smart-tax",
+        "region": "eu-west",
+        "customer_tier": "free",
+        "payment_gateway": "legacy-pay",
+        "cart_value": 418.18
+      }
+    },
+    {
+      "dashboard": "customer_experience_watch",
+      "alert_id": "cx-00036",
+      "incident_key": "RuntimeError|inventory race condition: reserved -# units for sku|inventory_service",
+      "title": "RuntimeError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.518148+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000200",
+      "error_type": "RuntimeError",
+      "error_message": "inventory race condition: reserved -1 units for sku",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "async-inventory",
+        "region": "eu-west",
+        "customer_tier": "free",
+        "payment_gateway": "stripe",
+        "cart_value": 251.56
+      }
+    },
+    {
+      "dashboard": "customer_experience_watch",
+      "alert_id": "cx-00037",
+      "incident_key": "TimeoutError|tax service timed out after #s in eu-west|tax_service",
+      "title": "TimeoutError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.518521+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000207",
+      "error_type": "TimeoutError",
+      "error_message": "tax service timed out after 3.2s in eu-west",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "smart-tax",
+        "region": "eu-west",
+        "customer_tier": "pro",
+        "payment_gateway": "stripe",
+        "cart_value": 24.13
+      }
+    },
+    {
+      "dashboard": "customer_experience_watch",
+      "alert_id": "cx-00038",
+      "incident_key": "ValueError|currency mismatch: expected usd, got us$|payment_service",
+      "title": "ValueError on checkout",
+      "severity": "high",
+      "timestamp": "2026-02-21T07:28:48.518938+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000215",
+      "error_type": "ValueError",
+      "error_message": "currency mismatch: expected USD, got US$",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "control",
+        "region": "eu-west",
+        "customer_tier": "free",
+        "payment_gateway": "legacy-pay",
+        "cart_value": 629.0
+      }
+    },
+    {
+      "dashboard": "customer_experience_watch",
+      "alert_id": "cx-00039",
+      "incident_key": "ValueError|currency mismatch: expected usd, got us$|payment_service",
+      "title": "ValueError on checkout",
+      "severity": "high",
+      "timestamp": "2026-02-21T07:28:48.519460+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000226",
+      "error_type": "ValueError",
+      "error_message": "currency mismatch: expected USD, got US$",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "control",
+        "region": "eu-west",
+        "customer_tier": "free",
+        "payment_gateway": "legacy-pay",
+        "cart_value": 634.75
+      }
+    },
+    {
+      "dashboard": "customer_experience_watch",
+      "alert_id": "cx-00040",
+      "incident_key": "RuntimeError|inventory lock wait timeout|inventory_service",
+      "title": "RuntimeError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.520281+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000245",
+      "error_type": "RuntimeError",
+      "error_message": "inventory lock wait timeout",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "async-inventory",
+        "region": "ap-south",
+        "customer_tier": "free",
+        "payment_gateway": "adyen",
+        "cart_value": 395.86
+      }
+    },
+    {
+      "dashboard": "customer_experience_watch",
+      "alert_id": "cx-00041",
+      "incident_key": "TimeoutError|tax service timed out after #s in eu-west|tax_service",
+      "title": "TimeoutError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.520615+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000251",
+      "error_type": "TimeoutError",
+      "error_message": "tax service timed out after 3.2s in eu-west",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "smart-tax",
+        "region": "eu-west",
+        "customer_tier": "pro",
+        "payment_gateway": "adyen",
+        "cart_value": 244.2
+      }
+    },
+    {
+      "dashboard": "customer_experience_watch",
+      "alert_id": "cx-00042",
+      "incident_key": "RuntimeError|inventory race condition: reserved -# units for sku|inventory_service",
+      "title": "RuntimeError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.521107+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000261",
+      "error_type": "RuntimeError",
+      "error_message": "inventory race condition: reserved -1 units for sku",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "async-inventory",
+        "region": "eu-west",
+        "customer_tier": "free",
+        "payment_gateway": "stripe",
+        "cart_value": 42.56
+      }
+    },
+    {
+      "dashboard": "customer_experience_watch",
+      "alert_id": "cx-00043",
+      "incident_key": "ConnectionError|tax endpoint returned malformed chunked response|tax_service",
+      "title": "ConnectionError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.521397+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000266",
+      "error_type": "ConnectionError",
+      "error_message": "tax endpoint returned malformed chunked response",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "control",
+        "region": "eu-west",
+        "customer_tier": "free",
+        "payment_gateway": "adyen",
+        "cart_value": 332.12
+      }
+    },
+    {
+      "dashboard": "customer_experience_watch",
+      "alert_id": "cx-00045",
+      "incident_key": "RuntimeError|inventory race condition: reserved -# units for sku|inventory_service",
+      "title": "RuntimeError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.522391+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000286",
+      "error_type": "RuntimeError",
+      "error_message": "inventory race condition: reserved -1 units for sku",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "async-inventory",
+        "region": "ap-south",
+        "customer_tier": "free",
+        "payment_gateway": "stripe",
+        "cart_value": 93.5
+      }
+    },
+    {
+      "dashboard": "customer_experience_watch",
+      "alert_id": "cx-00046",
+      "incident_key": "TimeoutError|tax service timed out after #s in eu-west|tax_service",
+      "title": "TimeoutError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.522759+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000293",
+      "error_type": "TimeoutError",
+      "error_message": "tax service timed out after 3.2s in eu-west",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "smart-tax",
+        "region": "eu-west",
+        "customer_tier": "free",
+        "payment_gateway": "adyen",
+        "cart_value": 127.13
+      }
+    },
+    {
+      "dashboard": "customer_experience_watch",
+      "alert_id": "cx-00047",
+      "incident_key": "TimeoutError|tax service timed out after #s in eu-west|tax_service",
+      "title": "TimeoutError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.523361+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000306",
+      "error_type": "TimeoutError",
+      "error_message": "tax service timed out after 3.2s in eu-west",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "smart-tax",
+        "region": "eu-west",
+        "customer_tier": "pro",
+        "payment_gateway": "stripe",
+        "cart_value": 130.3
+      }
+    },
+    {
+      "dashboard": "customer_experience_watch",
+      "alert_id": "cx-00050",
+      "incident_key": "TimeoutError|tax service timed out after #s in eu-west|tax_service",
+      "title": "TimeoutError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.524137+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000318",
+      "error_type": "TimeoutError",
+      "error_message": "tax service timed out after 3.2s in eu-west",
+      "metadata": {
+        "release": "2026.02.19",
+        "experiment": "smart-tax",
+        "region": "eu-west",
+        "customer_tier": "free",
+        "payment_gateway": "stripe",
+        "cart_value": 367.72
+      }
+    },
+    {
+      "dashboard": "customer_experience_watch",
+      "alert_id": "cx-00055",
+      "incident_key": "PermissionError|payment risk engine soft-declined transaction|payment_service",
+      "title": "PermissionError on checkout",
+      "severity": "high",
+      "timestamp": "2026-02-21T07:28:48.525956+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000352",
+      "error_type": "PermissionError",
+      "error_message": "payment risk engine soft-declined transaction",
+      "metadata": {
+        "release": "2026.02.19",
+        "experiment": "control",
+        "region": "ap-south",
+        "customer_tier": "free",
+        "payment_gateway": "adyen",
+        "cart_value": 574.12
+      }
+    },
+    {
+      "dashboard": "customer_experience_watch",
+      "alert_id": "cx-00056",
+      "incident_key": "PermissionError|payment risk engine soft-declined transaction|payment_service",
+      "title": "PermissionError on checkout",
+      "severity": "high",
+      "timestamp": "2026-02-21T07:28:48.526145+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000354",
+      "error_type": "PermissionError",
+      "error_message": "payment risk engine soft-declined transaction",
+      "metadata": {
+        "release": "2026.02.15",
+        "experiment": "control",
+        "region": "ap-south",
+        "customer_tier": "free",
+        "payment_gateway": "legacy-pay",
+        "cart_value": 626.46
+      }
+    },
+    {
+      "dashboard": "customer_experience_watch",
+      "alert_id": "cx-00057",
+      "incident_key": "TimeoutError|tax service timed out after #s in eu-west|tax_service",
+      "title": "TimeoutError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.526595+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000360",
+      "error_type": "TimeoutError",
+      "error_message": "tax service timed out after 3.2s in eu-west",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "smart-tax",
+        "region": "eu-west",
+        "customer_tier": "free",
+        "payment_gateway": "stripe",
+        "cart_value": 570.96
+      }
+    },
+    {
+      "dashboard": "customer_experience_watch",
+      "alert_id": "cx-00058",
+      "incident_key": "TimeoutError|tax service timed out after #s in eu-west|tax_service",
+      "title": "TimeoutError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.526834+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000363",
+      "error_type": "TimeoutError",
+      "error_message": "tax service timed out after 3.2s in eu-west",
+      "metadata": {
+        "release": "2026.02.19",
+        "experiment": "smart-tax",
+        "region": "eu-west",
+        "customer_tier": "free",
+        "payment_gateway": "adyen",
+        "cart_value": 241.77
+      }
+    },
+    {
+      "dashboard": "customer_experience_watch",
+      "alert_id": "cx-00059",
+      "incident_key": "PermissionError|payment risk engine soft-declined transaction|payment_service",
+      "title": "PermissionError on checkout",
+      "severity": "high",
+      "timestamp": "2026-02-21T07:28:48.527593+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000380",
+      "error_type": "PermissionError",
+      "error_message": "payment risk engine soft-declined transaction",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "control",
+        "region": "eu-west",
+        "customer_tier": "free",
+        "payment_gateway": "adyen",
+        "cart_value": 573.2
+      }
+    },
+    {
+      "dashboard": "customer_experience_watch",
+      "alert_id": "cx-00061",
+      "incident_key": "TimeoutError|tax service timed out after #s in eu-west|tax_service",
+      "title": "TimeoutError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.527966+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000384",
+      "error_type": "TimeoutError",
+      "error_message": "tax service timed out after 3.2s in eu-west",
+      "metadata": {
+        "release": "2026.02.15",
+        "experiment": "smart-tax",
+        "region": "eu-west",
+        "customer_tier": "pro",
+        "payment_gateway": "stripe",
+        "cart_value": 418.97
+      }
+    },
+    {
+      "dashboard": "customer_experience_watch",
+      "alert_id": "cx-00063",
+      "incident_key": "PermissionError|payment risk engine soft-declined transaction|payment_service",
+      "title": "PermissionError on checkout",
+      "severity": "high",
+      "timestamp": "2026-02-21T07:28:48.528402+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000390",
+      "error_type": "PermissionError",
+      "error_message": "payment risk engine soft-declined transaction",
+      "metadata": {
+        "release": "2026.02.15",
+        "experiment": "smart-tax",
+        "region": "ap-south",
+        "customer_tier": "pro",
+        "payment_gateway": "stripe",
+        "cart_value": 630.12
+      }
+    },
+    {
+      "dashboard": "customer_experience_watch",
+      "alert_id": "cx-00067",
+      "incident_key": "RuntimeError|inventory race condition: reserved -# units for sku|inventory_service",
+      "title": "RuntimeError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.529911+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000418",
+      "error_type": "RuntimeError",
+      "error_message": "inventory race condition: reserved -1 units for sku",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "async-inventory",
+        "region": "ap-south",
+        "customer_tier": "free",
+        "payment_gateway": "stripe",
+        "cart_value": 388.7
+      }
+    },
+    {
+      "dashboard": "customer_experience_watch",
+      "alert_id": "cx-00068",
+      "incident_key": "TimeoutError|tax service timed out after #s in eu-west|tax_service",
+      "title": "TimeoutError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.530284+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000425",
+      "error_type": "TimeoutError",
+      "error_message": "tax service timed out after 3.2s in eu-west",
+      "metadata": {
+        "release": "2026.02.15",
+        "experiment": "smart-tax",
+        "region": "eu-west",
+        "customer_tier": "free",
+        "payment_gateway": "stripe",
+        "cart_value": 388.87
+      }
+    },
+    {
+      "dashboard": "customer_experience_watch",
+      "alert_id": "cx-00069",
+      "incident_key": "TimeoutError|tax service timed out after #s in eu-west|tax_service",
+      "title": "TimeoutError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.530543+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000429",
+      "error_type": "TimeoutError",
+      "error_message": "tax service timed out after 3.2s in eu-west",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "smart-tax",
+        "region": "eu-west",
+        "customer_tier": "free",
+        "payment_gateway": "stripe",
+        "cart_value": 501.34
+      }
+    },
+    {
+      "dashboard": "customer_experience_watch",
+      "alert_id": "cx-00070",
+      "incident_key": "TimeoutError|tax service timed out after #s in eu-west|tax_service",
+      "title": "TimeoutError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.530794+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000433",
+      "error_type": "TimeoutError",
+      "error_message": "tax service timed out after 3.2s in eu-west",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "smart-tax",
+        "region": "eu-west",
+        "customer_tier": "free",
+        "payment_gateway": "stripe",
+        "cart_value": 182.6
+      }
+    },
+    {
+      "dashboard": "customer_experience_watch",
+      "alert_id": "cx-00071",
+      "incident_key": "PermissionError|payment risk engine soft-declined transaction|payment_service",
+      "title": "PermissionError on checkout",
+      "severity": "high",
+      "timestamp": "2026-02-21T07:28:48.530939+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000434",
+      "error_type": "PermissionError",
+      "error_message": "payment risk engine soft-declined transaction",
+      "metadata": {
+        "release": "2026.02.15",
+        "experiment": "control",
+        "region": "eu-west",
+        "customer_tier": "free",
+        "payment_gateway": "adyen",
+        "cart_value": 563.45
+      }
+    },
+    {
+      "dashboard": "customer_experience_watch",
+      "alert_id": "cx-00072",
+      "incident_key": "RuntimeError|inventory race condition: reserved -# units for sku|inventory_service",
+      "title": "RuntimeError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.531200+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000438",
+      "error_type": "RuntimeError",
+      "error_message": "inventory race condition: reserved -1 units for sku",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "async-inventory",
+        "region": "ap-south",
+        "customer_tier": "enterprise",
+        "payment_gateway": "stripe",
+        "cart_value": 344.43
+      }
+    },
+    {
+      "dashboard": "customer_experience_watch",
+      "alert_id": "cx-00073",
+      "incident_key": "ValueError|currency mismatch: expected usd, got us$|payment_service",
+      "title": "ValueError on checkout",
+      "severity": "high",
+      "timestamp": "2026-02-21T07:28:48.531870+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000453",
+      "error_type": "ValueError",
+      "error_message": "currency mismatch: expected USD, got US$",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "new-checkout",
+        "region": "ap-south",
+        "customer_tier": "free",
+        "payment_gateway": "legacy-pay",
+        "cart_value": 93.75
+      }
+    },
+    {
+      "dashboard": "customer_experience_watch",
+      "alert_id": "cx-00076",
+      "incident_key": "RuntimeError|inventory lock wait timeout|inventory_service",
+      "title": "RuntimeError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.532787+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000469",
+      "error_type": "RuntimeError",
+      "error_message": "inventory lock wait timeout",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "smart-tax",
+        "region": "ap-south",
+        "customer_tier": "free",
+        "payment_gateway": "adyen",
+        "cart_value": 311.27
+      }
+    },
+    {
+      "dashboard": "customer_experience_watch",
+      "alert_id": "cx-00080",
+      "incident_key": "TimeoutError|tax service timed out after #s in eu-west|tax_service",
+      "title": "TimeoutError on checkout",
+      "severity": "critical",
+      "timestamp": "2026-02-21T07:28:48.534205+00:00",
+      "service": "chaos-orders",
+      "order_id": "ord-000495",
+      "error_type": "TimeoutError",
+      "error_message": "tax service timed out after 3.2s in eu-west",
+      "metadata": {
+        "release": "2026.02.21",
+        "experiment": "smart-tax",
+        "region": "eu-west",
+        "customer_tier": "free",
+        "payment_gateway": "stripe",
+        "cart_value": 316.29
+      }
+    }
+  ]
+}
